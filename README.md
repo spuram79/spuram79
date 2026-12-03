@@ -2,11 +2,9 @@
 
 **CTO | Solution Architect | Engineering Leader**  
 📍 Hyderabad, India | 📧 puram.santosh@gmail.com
-
----
-
+------------------------------------------------------------------------------
 ## About Me
-
+------------------------------------------------------------------------------
 Solution Architect and CTO with **20+ years** delivering scalable, cloud-native platforms across
 financial services, regulated fintech, BPM automation, and AI-enabled decision systems.
 
@@ -21,7 +19,7 @@ financial services, regulated fintech, BPM automation, and AI-enabled decision s
 ---
 
 ## What I'm Building — OneSuite 2.0
-
+------------------------------------------------------------------------------
 A production-grade, compliance-first Group ERP and NBFC lending platform:
 
 - 🧩 **31 .NET 9 microservices** across 11 domain folders
@@ -39,7 +37,7 @@ A production-grade, compliance-first Group ERP and NBFC lending platform:
 ---
 
 ## 5 SaaS Products Built in Parallel
-
+------------------------------------------------------------------------------
 | Product | Stack | What it does |
 |---|---|---|
 | **EasyScrumBan** | NestJS · React · PostgreSQL · Redis · Elasticsearch | Jira-equivalent Scrum + Kanban |
@@ -51,7 +49,7 @@ A production-grade, compliance-first Group ERP and NBFC lending platform:
 ---
 
 ## Tech Stack
-
+------------------------------------------------------------------------------
 ```text
 Backend:    .NET 9 / C#  ·  Python 3.12  ·  Java  ·  FastAPI  ·  NestJS
 Frontend:   Angular 19  ·  React 18/19  ·  TypeScript  ·  Module Federation
@@ -63,3 +61,26 @@ Cloud:      Azure  ·  PCF  ·  OCP  ·  Kubernetes  ·  Docker  ·  Helm
 BPM:        Pega (LSA)  ·  IBM BPM  ·  K2 BlackPearl  ·  ServiceNow
 AI:         Claude Code  ·  GitHub Co-pilot  ·  Tachyon  ·  UIPath RPA
 Observ:     OpenTelemetry  ·  Prometheus  ·  Grafana  ·  AppDynamics  ·  Splunk
+
+Career Timeline
+------------------------------------------------------------------------------
+2026–now   CTO              Kapil IT (Kapilit)             Hyderabad
+2010–2025  Eng Manager (VP) Wells Fargo India Solutions    Hyderabad
+2009–2010  Sr SWE           Cognizant Technology Solutions
+2008–2009  Team Lead        Deloitte Consulting
+2007–2008  Sr SWE           Countrywide Financial Corporation
+2006–2006  SWE              Accenture (Client: Microsoft)
+2005–2006  Assoc SWE        Kenexa Technologies
+
+Certifications
+------------------------------------------------------------------------------
+🏅 Microsoft Azure Fundamentals (AZ-900)
+🏅 Pega Lead System Architect Part 1 | Certified Senior System Architect
+🏅 SAFe Agile | Six Sigma Yellow Belt | PMP-aligned (60-hour training)
+
+Recognition
+------------------------------------------------------------------------------
+🏆 Wells Fargo Service Excellence Award — 2013 & 2020
+🏆 Wells Fargo Annual Conclave Gold Award — 2016
+🎤 Speaker at IIT Basara — Emerging Technologies in BPM
+🗣️ Spokesperson — Telangana Information Technology Association (TITA)
